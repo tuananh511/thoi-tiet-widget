@@ -1,0 +1,18 @@
+[
+ {
+  "StationName": "Lê Chân (Tp Hải Phòng)",
+  "ProvinceName": "Hải Phòng",
+  "Name": "Lê Chân (Tp Hải Phòng)",
+  "TimeObservation": "16",
+  "Province_ID": "018",
+  "Current_Temp": 22.0,
+  "Rainfall": 0.0,
+  "Humidity": 71.0,
+  "Visibility": null,
+  "Sunrise": null,
+  "Sunset": null,
+  "Wind": "Gió nam - tốc độ: 2 m/s",
+  "Weather_Text": "Ít mây, trời nắng",
+  "Icon": "Upload/WeatherSymbol/2008/8/22/340.png"
+ }
+]

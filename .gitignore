@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+build/
+dist/
+sim-*/
+*.exe
+*.o
+release-notes.md
+.vscode/
+.idea/
+
+# Cấu hình riêng, có API key và vị trí của bạn.
+config.ini
