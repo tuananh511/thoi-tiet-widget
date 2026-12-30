@@ -2,8 +2,7 @@
 
 Phiên bản theo [SemVer](https://semver.org/lang/vi/).
 
-## 0.1.0 - bản thử
-
+## 0.1.0
 Bản đầu tiên. Đã chạy tạm ổn trên máy Windows của tác giả, chưa thử hết từng nguồn và từng tình huống.
 
 - Widget thời tiết trên nền desktop, một file `.exe` khoảng 290 KB, không cần cài thêm gì. Lúc nghỉ không tốn CPU.
